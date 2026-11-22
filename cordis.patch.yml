@@ -1,0 +1,5 @@
+- insert:
+    - id: nk-main
+      name: "@xyb-community/nk-workbench"
+      config:
+        root: !!js dshHomePath('nk')

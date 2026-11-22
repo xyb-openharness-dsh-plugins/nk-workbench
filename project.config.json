@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/nk-workbench",
+  "title": "小角宝 NeuroPal · 神经营养性角膜炎（NK）患者与照护者工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/nk-workbench",
+  "description": "神经营养性角膜炎（NK）患者与照护者的本机优先工作台：角膜知觉测量（SENSITIVITY）与荧光素染色积分（FLS）随访、持续性上皮缺损（PED）与基质溃疡深度监测、最佳矫正视力与眼压记录、重组人神经生长因子（rhNGF/塞奈吉明）用药与角膜神经再生随访清单",
+  "slug": "nk",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "神经营养性角膜炎（NK）成人患者、带状疱疹/单纯疱疹后角膜病变患者、听神经瘤等神经术后患者、照护者及眼表角膜专科随访医生",
+  "scenario": "三叉神经受损或疱疹感染后角膜知觉丧失与持续性上皮缺损日常护理记录、裂隙灯与活体共聚焦显微镜定期复查追踪、重组人神经生长因子（rhNGF/塞奈吉明）8周疗程全周期管理及无防腐剂滴眼液用药执行",
+  "coreFlow": [
+    "进入工作台并配置本机病历持久化安全目录",
+    "录入并查看角膜知觉测量SENSITIVITY、荧光素染色积分FLS、持续上皮缺损面积PED_SIZE、眼压IOP等眼表关键指标与自觉症状",
+    "记录活体共聚焦显微镜IVCM_NERVE检查、塞奈吉明rhNGF点药打卡与治疗事件记录",
+    "检索匹配NK临床试验并导出复诊沟通摘要"
+  ],
+  "completion": "完成角膜知觉与染色积分监测、自觉症状与眼压记录、神经生长因子用药阶段管理、临床试验精准匹配及复诊报告一键生成，全量持久化于本机SQLite"
+}
